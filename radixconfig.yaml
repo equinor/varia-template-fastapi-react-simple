@@ -2,6 +2,8 @@ apiVersion: radix.equinor.com/v1
 kind: RadixApplication
 metadata:
   name: ${{values.appName}}
+  annotations:
+    easyauth.radix.equinor.com: ""
 spec:
   build:
     useBuildKit: true
